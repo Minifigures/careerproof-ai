@@ -64,3 +64,6 @@ docs/DEMO*.md
 docs/REHEARSAL*.md
 docs/SUBMISSION*.md
 docs/DEVPOST*.md
+
+# security sweep
+*.key
